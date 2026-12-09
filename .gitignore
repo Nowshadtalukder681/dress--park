@@ -1,0 +1,8 @@
+bin/
+obj/
+Installer/Publish/
+Installer/Output/
+.vs/
+*.db
+*.db-wal
+*.db-shm
